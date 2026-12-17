@@ -8,8 +8,9 @@ FROM
 WHERE
   jenis != '0'
   AND date(created) BETWEEN '2026-11-01'
-  AND '2026-11-31'
-  AND owner IN (
+  and '2026-11-30'
+  AND kode = '01080500'
+  AND owner in (
     'AD',
     'AS',
     'AP',
@@ -17,12 +18,17 @@ WHERE
     'BL',
     'BO',
     'BK',
+    'CC',
+    'CS',
     'CK',
     'CI',
     'ATMK',
+    'HGAS',
+    'HGAR',
+    'SHKC',
+    'HGSO',
     'BB',
     'BE',
-    'BN',
     'BR',
     'BA',
     'CH',
@@ -50,8 +56,6 @@ WHERE
     'MD',
     'MN',
     'MJ',
-    'MTH',
-    'MC',
     'PG',
     'PE',
     'PL',
@@ -79,7 +83,6 @@ WHERE
     'TN',
     'TD',
     'VB',
-    'WY',
     'BI',
     'GS',
     'GY',
@@ -88,6 +91,7 @@ WHERE
     'GV',
     'GR',
     'HI',
+    'HO',
     'JS',
     'JGJ',
     'KW',
@@ -111,7 +115,6 @@ WHERE
     'TS',
     'WTC'
   )
-  AND kode = '01080500'
 GROUP BY
   kode,
   jenis
