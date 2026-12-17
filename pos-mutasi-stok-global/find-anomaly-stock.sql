@@ -128,7 +128,25 @@ WITH ranked AS (
       'TU',
       'TB',
       'TS',
-      'WTC'
+      'WTC',
+      'AG',
+      'CC',
+      'CS',
+      'BR',
+      'JB',
+      'KUR',
+      'MTH',
+      'PDR',
+      'PRT',
+      'PN',
+      'SD',
+      'SK',
+      'SRT',
+      'TL',
+      'HO',
+      'B2B',
+      'B2BS',
+      'DB'
     )
     AND created BETWEEN '2022-01-01 00:00:00'
     AND '2026-08-31 23:59:59'

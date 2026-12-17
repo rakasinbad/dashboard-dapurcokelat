@@ -7,8 +7,8 @@ FROM
   dci.stok_card
 WHERE
   jenis != '0'
-  AND date(created) BETWEEN '2026-01-01'
-  AND '2026-01-31'
+  AND date(created) BETWEEN '2026-11-01'
+  AND '2026-11-31'
   AND owner IN (
     'AD',
     'AS',
@@ -111,7 +111,7 @@ WHERE
     'TS',
     'WTC'
   )
-  AND kode = '50010001'
+  AND kode = '01080500'
 GROUP BY
   kode,
   jenis
