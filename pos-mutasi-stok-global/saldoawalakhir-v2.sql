@@ -11,7 +11,7 @@ WITH prev_month AS (
   FROM
     dci.stok_card
   WHERE
-    kode = '52220001'
+    kode = '01080500'
     AND owner IN (
       'AD',
       'AS',
@@ -116,8 +116,8 @@ WITH prev_month AS (
       'TS',
       'WTC'
     )
-    AND created BETWEEN '2026-08-01 00:00:00'
-    AND '2026-08-31 23:59:59'
+    AND created BETWEEN '2026-10-01 00:00:00'
+    AND '2026-10-31 23:59:59'
     AND jenis != '0'
 ),
 -- Current month's transactions per owner
@@ -129,7 +129,7 @@ curr_transactions AS (
   FROM
     dci.stok_card
   WHERE
-    kode = '52220001'
+    kode = '01080500'
     AND owner IN (
       'AD',
       'AS',
@@ -234,8 +234,8 @@ curr_transactions AS (
       'TS',
       'WTC'
     )
-    AND created BETWEEN '2026-09-01 00:00:00'
-    AND '2026-10-31 23:59:59'
+    AND created BETWEEN '2026-11-01 00:00:00'
+    AND '2026-11-30 23:59:59'
     AND jenis != '0'
   GROUP BY
     owner
@@ -254,7 +254,7 @@ curr_month AS (
   FROM
     dci.stok_card
   WHERE
-    kode = '50020011'
+    kode = '01080500'
     AND owner IN (
       'AD',
       'AS',
@@ -359,8 +359,8 @@ curr_month AS (
       'TS',
       'WTC'
     )
-    AND created BETWEEN '2026-09-01 00:00:00'
-    AND '2026-10-31 23:59:59'
+    AND created BETWEEN '2026-11-01 00:00:00'
+    AND '2026-11-30 23:59:59'
     AND jenis != '0'
 )
 SELECT

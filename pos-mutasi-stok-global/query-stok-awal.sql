@@ -232,6 +232,6 @@ WHERE
 		'TS',
 		'WTC'
 	)
-	AND kode = '17180102'
+	AND kode = '40080201'
 GROUP BY
 	su.k

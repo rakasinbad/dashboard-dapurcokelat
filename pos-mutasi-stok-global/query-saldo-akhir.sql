@@ -117,8 +117,8 @@ FROM
 				'WTC'
 			)
 			AND jenis != 0
-			AND DATE(created) BETWEEN DATE_SUB('2026-08-31', INTERVAL 3 YEAR)
-			AND '2026-08-31'
+			AND DATE(created) BETWEEN DATE_SUB('2026-11-30', INTERVAL 3 YEAR)
+			AND '2026-11-30'
 		GROUP BY
 			owner,
 			kode
@@ -127,8 +127,8 @@ FROM
 	AND sc.`owner` = su.owner
 WHERE
 	jenis != 0
-	AND DATE(created) BETWEEN DATE_SUB('2026-08-31', INTERVAL 3 YEAR)
-	AND '2026-08-31'
+	AND DATE(created) BETWEEN DATE_SUB('2026-11-30', INTERVAL 3 YEAR)
+	AND '2026-11-30'
 	AND sc.owner IN (
 		'AD',
 		'AS',
@@ -233,6 +233,6 @@ WHERE
 		'TS',
 		'WTC'
 	)
-	AND sc.kode = '03010100'
+	AND sc.kode = '40080201'
 GROUP BY
 	su.k
